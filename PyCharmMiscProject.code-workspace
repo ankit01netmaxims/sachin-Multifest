@@ -1,0 +1,25 @@
+{
+	"folders": [
+		{
+			"path": ".."
+		},
+		{
+			"path": "../__pycache__"
+		},
+		{
+			"path": "../allure-results"
+		},
+		{
+			"path": "../assets"
+		},
+		{
+			"path": "../DSS"
+		},
+		{
+			"path": "../Multifest"
+		},
+		{
+			"path": "../Multifest/__pycache__"
+		}
+	]
+}
